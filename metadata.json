@@ -1,0 +1,6 @@
+{
+  "name": "Virtual Raspberry Pi 5 & IoT Simulator",
+  "description": "Interactive browser-based Raspberry Pi 5 and IoT hardware simulator with real-time Python execution, live GPIO breadboard visualizer, and preset presentation demos for judges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
